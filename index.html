@@ -459,9 +459,50 @@
     <h2>Untagged Speakers — Without Tags (Baseline)</h2>
     <p class="section-desc">
       These five speakers — <strong>Sunaina, Mahendra, Lakshmidevi, Anitasingh, Rekha</strong> — had
-      <em>no</em> paralinguistic annotations in training. Plain-text inference produces natural speech
-      but no paralinguistic event is triggered. This is the baseline to compare against TRACE.
+      <em>no</em> paralinguistic annotations in training. Plain-text inference (no tags in input)
+      produces natural speech but no paralinguistic event is triggered. This is the baseline to compare against TRACE.
     </p>
+
+    <!-- ── Sentence display (plain, no tags) ── -->
+    <div class="sentences-grid" style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1.5rem;">
+      <div>
+        <div style="display:flex;align-items:center;gap:.4rem;font-size:.77rem;color:var(--muted);margin-bottom:.3rem;">
+          <span class="badge lang-en">EN</span> Sample&nbsp;1 — no paralinguistic tag
+        </div>
+        <div class="sentence-box">
+          Today was absolutely wonderful! The entire team finished the project well ahead of schedule.
+          Can you believe they actually pulled it off? I am so incredibly proud of every single person.
+          This achievement truly deserves a big celebration tonight.
+        </div>
+        <div style="display:flex;align-items:center;gap:.4rem;font-size:.77rem;color:var(--muted);margin-bottom:.3rem;">
+          <span class="badge lang-en">EN</span> Sample&nbsp;2 — no paralinguistic tag
+        </div>
+        <div class="sentence-box">
+          I have been working on this challenging quarterly report for three straight days without proper rest.
+          The deadline is tomorrow morning and there is still so much left to cover.
+          I really hope things become a little easier after this difficult week is over.
+        </div>
+      </div>
+      <div>
+        <div style="display:flex;align-items:center;gap:.4rem;font-size:.77rem;color:var(--muted);margin-bottom:.3rem;">
+          <span class="badge lang-hi">HI</span> Sample&nbsp;1 — no paralinguistic tag
+        </div>
+        <div class="sentence-box">
+          आज का दिन सच में बेहद खूबसूरत रहा, पूरी टीम ने प्रोजेक्ट समय से काफी पहले खत्म कर दिया।
+          क्या आप विश्वास कर सकते हैं कि उन्होंने यह कर दिखाया?
+          मुझे अपने सभी साथियों पर बहुत गर्व है। आज रात तो जश्न जरूर बनता है।
+        </div>
+        <div style="display:flex;align-items:center;gap:.4rem;font-size:.77rem;color:var(--muted);margin-bottom:.3rem;">
+          <span class="badge lang-hi">HI</span> Sample&nbsp;2 — no paralinguistic tag
+        </div>
+        <div class="sentence-box">
+          मैं तीन दिनों से बिना आराम के इस मुश्किल तिमाही रिपोर्ट पर काम कर रहा हूँ।
+          कल सुबह डेडलाइन है और अभी भी बहुत काम बाकी है।
+          उम्मीद है कि इस कठिन हफ्ते के बाद सब कुछ थोड़ा आसान हो जाएगा।
+        </div>
+      </div>
+    </div>
+
     <div class="tab-bar" id="notag-tabs">
       <button class="tab-btn active" onclick="switchTab('notag','en')">🇬🇧 English</button>
       <button class="tab-btn" onclick="switchTab('notag','hi')">🇮🇳 Hindi</button>
@@ -485,6 +526,51 @@
       TRACE successfully transfers the acoustic event to each speaker while preserving their
       voice identity — even though they had <em>zero</em> tagged training samples.
     </p>
+
+    <!-- ── Sentence display (with tags highlighted) ── -->
+    <div class="sentences-grid" style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1.5rem;">
+      <div>
+        <div style="display:flex;align-items:center;gap:.4rem;font-size:.77rem;color:var(--muted);margin-bottom:.3rem;">
+          <span class="badge lang-en">EN</span> Sample&nbsp;1 — with <span class="tag-highlight">&lt;laugh&gt;</span>
+        </div>
+        <div class="sentence-box">
+          Today was absolutely wonderful! The entire team finished the project well ahead of schedule.
+          <span class="tag-highlight">&lt;laugh&gt;</span>
+          Can you believe they actually pulled it off? I am so incredibly proud of every single person.
+          This achievement truly deserves a big celebration tonight.
+        </div>
+        <div style="display:flex;align-items:center;gap:.4rem;font-size:.77rem;color:var(--muted);margin-bottom:.3rem;">
+          <span class="badge lang-en">EN</span> Sample&nbsp;2 — with <span class="tag-highlight">&lt;sigh&gt;</span>
+        </div>
+        <div class="sentence-box">
+          I have been working on this challenging quarterly report for three straight days without proper rest.
+          <span class="tag-highlight">&lt;sigh&gt;</span>
+          The deadline is tomorrow morning and there is still so much left to cover.
+          I really hope things become a little easier after this difficult week is over.
+        </div>
+      </div>
+      <div>
+        <div style="display:flex;align-items:center;gap:.4rem;font-size:.77rem;color:var(--muted);margin-bottom:.3rem;">
+          <span class="badge lang-hi">HI</span> Sample&nbsp;1 — with <span class="tag-highlight">&lt;laugh&gt;</span>
+        </div>
+        <div class="sentence-box">
+          आज का दिन सच में बेहद खूबसूरत रहा, पूरी टीम ने प्रोजेक्ट समय से काफी पहले खत्म कर दिया।
+          <span class="tag-highlight">&lt;laugh&gt;</span>
+          क्या आप विश्वास कर सकते हैं कि उन्होंने यह कर दिखाया?
+          मुझे अपने सभी साथियों पर बहुत गर्व है। आज रात तो जश्न जरूर बनता है।
+        </div>
+        <div style="display:flex;align-items:center;gap:.4rem;font-size:.77rem;color:var(--muted);margin-bottom:.3rem;">
+          <span class="badge lang-hi">HI</span> Sample&nbsp;2 — with <span class="tag-highlight">&lt;sigh&gt;</span>
+        </div>
+        <div class="sentence-box">
+          मैं तीन दिनों से बिना आराम के इस मुश्किल तिमाही रिपोर्ट पर काम कर रहा हूँ।
+          <span class="tag-highlight">&lt;sigh&gt;</span>
+          कल सुबह डेडलाइन है और अभी भी बहुत काम बाकी है।
+          उम्मीद है कि इस कठिन हफ्ते के बाद सब कुछ थोड़ा आसान हो जाएगा।
+        </div>
+      </div>
+    </div>
+
     <div class="tab-bar" id="withtag-tabs">
       <button class="tab-btn active" onclick="switchTab('withtag','en')">🇬🇧 English</button>
       <button class="tab-btn" onclick="switchTab('withtag','hi')">🇮🇳 Hindi</button>
@@ -614,17 +700,23 @@ function buildCard(sp, lang, folder, type) {
     ? `<span class="badge lang-en">EN</span>`
     : `<span class="badge lang-hi">HI</span>`;
 
-  const samples = Object.entries(SAMPLES).map(([sn, meta]) => `
+  const samples = Object.entries(SAMPLES).map(([sn, meta]) => {
+    // "without" type = plain text, no tag label; tagged/with = show tag
+    const tagLabel = type === "without"
+      ? `<span style="color:var(--muted);font-weight:500">plain text</span>`
+      : `<span style="color:#4f46e5;font-weight:600">${meta.tag}</span>`;
+    return `
     <div>
       <div class="sample-label">
         ${langBadge}
-        <span style="color:#4f46e5;font-weight:600">${meta.tag}</span>
+        ${tagLabel}
         <span>· ${meta.desc}</span>
       </div>
       <audio controls preload="none">
         <source src="audio/${folder}/${sp.slug}_${lang}_${sn}.wav" type="audio/wav"/>
       </audio>
-    </div>`).join("");
+    </div>`;
+  }).join("");
 
   return `
     <div class="speaker-card">
