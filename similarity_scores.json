@@ -1,0 +1,82 @@
+{
+  "avinash": {
+    "en_s1": 0.895,
+    "en_s2": 0.9051,
+    "hi_s1": 0.8992,
+    "hi_s2": 0.8518
+  },
+  "shivani": {
+    "en_s1": 0.8581,
+    "en_s2": 0.9114,
+    "hi_s1": 0.9223,
+    "hi_s2": 0.9245
+  },
+  "lakshmi": {
+    "en_s1": 0.8419,
+    "en_s2": 0.8951,
+    "hi_s1": 0.8757,
+    "hi_s2": 0.9047
+  },
+  "kalpana": {
+    "en_s1": 0.8957,
+    "en_s2": 0.9072,
+    "hi_s1": 0.8728,
+    "hi_s2": 0.9061
+  },
+  "shubham": {
+    "en_s1": 0.9162,
+    "en_s2": 0.8835,
+    "hi_s1": 0.9213,
+    "hi_s2": 0.8879
+  },
+  "sunaina": {
+    "notag_en_s1": 0.8784,
+    "withtag_en_s1": 0.8546,
+    "notag_en_s2": 0.9086,
+    "withtag_en_s2": 0.8779,
+    "notag_hi_s1": 0.9058,
+    "withtag_hi_s1": 0.9162,
+    "notag_hi_s2": 0.9372,
+    "withtag_hi_s2": 0.9259
+  },
+  "mahendra": {
+    "notag_en_s1": 0.9063,
+    "withtag_en_s1": 0.8513,
+    "notag_en_s2": 0.8796,
+    "withtag_en_s2": 0.886,
+    "notag_hi_s1": 0.8984,
+    "withtag_hi_s1": 0.8985,
+    "notag_hi_s2": 0.9235,
+    "withtag_hi_s2": 0.8957
+  },
+  "lakshmidevi": {
+    "notag_en_s1": 0.8549,
+    "withtag_en_s1": 0.8111,
+    "notag_en_s2": 0.8923,
+    "withtag_en_s2": 0.8732,
+    "notag_hi_s1": 0.8647,
+    "withtag_hi_s1": 0.8422,
+    "notag_hi_s2": 0.8911,
+    "withtag_hi_s2": 0.8526
+  },
+  "anitasingh": {
+    "notag_en_s1": 0.877,
+    "withtag_en_s1": 0.8864,
+    "notag_en_s2": 0.8584,
+    "withtag_en_s2": 0.8952,
+    "notag_hi_s1": 0.8889,
+    "withtag_hi_s1": 0.8798,
+    "notag_hi_s2": 0.8906,
+    "withtag_hi_s2": 0.8997
+  },
+  "rekha": {
+    "notag_en_s1": 0.9066,
+    "withtag_en_s1": 0.8936,
+    "notag_en_s2": 0.9091,
+    "withtag_en_s2": 0.8932,
+    "notag_hi_s1": 0.7576,
+    "withtag_hi_s1": 0.8773,
+    "notag_hi_s2": 0.8971,
+    "withtag_hi_s2": 0.9086
+  }
+}
